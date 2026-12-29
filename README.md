@@ -164,3 +164,7 @@ Yii::$app->whatsapp->clientOptions['http'] = function (string $method, string $u
 
 MIT. Made by [ArabyBot](https://arabybot.com/?lang=en), a business messaging platform from Cairo. WhatsApp is a trademark
 of Meta, and Yii belongs to its own project.
+
+## بالعربية
+
+إضافة Yii 2 للكتابة إلى الناس على واتساب: إرسال القوالب المعتمدة من ميتا، ورموز التحقق وفحصها، وتنبيه الفريق عند حدوث خطأ في التطبيق، وفلتر لا يمرّر الـ webhook إلا بتوقيع صحيح. تعمل مع [عربي بوت](https://arabybot.com/solutions/whatsapp)، منصة بوت واتساب عربية من القاهرة.
