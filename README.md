@@ -76,6 +76,9 @@ Keep the id and the number in the session. In a hidden field, a person could pro
 `already_resolved`, `too_many_attempts` or `not_found`. A wrong key or an unreachable API is an exception, never "wrong
 code". Digits from an Arabic or Persian keyboard are understood.
 
+The codes can leave from ArabyBot's shared number, which needs no Meta account and no monthly fee. [WhatsApp OTP providers and
+their prices](https://arabybot.com/guides/whatsapp-otp-providers?lang=en).
+
 ## Errors on WhatsApp
 
 ```php
@@ -167,4 +170,4 @@ of Meta, and Yii belongs to its own project.
 
 ## بالعربية
 
-إضافة Yii 2 للكتابة إلى الناس على واتساب: إرسال القوالب المعتمدة من ميتا، ورموز التحقق وفحصها، وتنبيه الفريق عند حدوث خطأ في التطبيق، وفلتر لا يمرّر الـ webhook إلا بتوقيع صحيح. تعمل مع [عربي بوت](https://arabybot.com/solutions/whatsapp)، منصة بوت واتساب عربية من القاهرة.
+إضافة Yii 2 للكتابة إلى الناس على واتساب: إرسال القوالب المعتمدة من ميتا، ورموز التحقق وفحصها، وتنبيه الفريق عند حدوث خطأ في التطبيق، وفلتر لا يمرّر الـ webhook إلا بتوقيع صحيح. تعمل مع [عربي بوت](https://arabybot.com/solutions/whatsapp)، منصة بوت واتساب عربية من القاهرة. ومن يريد رموز التحقق وحدها يقارن [مزوّدي خدمة OTP على واتساب](https://arabybot.com/guides/whatsapp-otp-providers) وتكلفة كل طريقة.
